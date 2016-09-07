@@ -1,4 +1,4 @@
-hey all. so here's what i'd love everyone to try by wednesday:
+hey all. so here's what i'd love everyone to try by next week:
 
 1 - download and install the **p5.js Editor**: http://p5js.org/download/ (scroll down to find the Editor)
 
