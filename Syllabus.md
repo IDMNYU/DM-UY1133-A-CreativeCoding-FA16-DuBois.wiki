@@ -47,6 +47,8 @@ In addition, we’ll be looking at other creative coding environments, notably A
 
 There is no required textbook for this class, but two excellent ones around Creative Coding are:
 
+Getting Started with p5.js, by Lauren McCarthy, Casey Reas, and Ben Fry.  https://p5js.org/books/
+
 Processing: A Programming Handbook for Visual Designers and Artists, by Casey Reas and Ben Fry.  ISBN: 0262182629.
 
 Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
