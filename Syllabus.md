@@ -49,7 +49,7 @@ There is no required textbook for this class, but two excellent ones around Crea
 
 Processing: A Programming Handbook for Visual Designers and Artists, by Casey Reas and Ben Fry.  ISBN: 0262182629.
 
-Nature of Code, by Dan Shiffman.  http://natureofcode.com
+Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
 
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
