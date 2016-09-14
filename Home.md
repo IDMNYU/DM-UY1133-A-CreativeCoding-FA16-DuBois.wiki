@@ -4,7 +4,7 @@ Take a look at the [[Syllabus]].
 
 **Getting Started**: notes from [[Class 1]].
 
-[[Assignment 1]] : Drawing Machine
+[[Assignment 1]]: Drawing Machine
 
 Software resources:
 
