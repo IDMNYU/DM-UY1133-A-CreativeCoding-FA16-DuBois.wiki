@@ -6,6 +6,12 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 1]]: Drawing Machine
 
+Human resources:
+
+Creative Coding GA: 
+
+Caitlin Sikora (idmcreativecodehelp@gmail.com).  Office hours: Fridays 1-4. MAGNET Room 845.
+
 Software resources:
 
 [P5.js](http://p5js.org)
