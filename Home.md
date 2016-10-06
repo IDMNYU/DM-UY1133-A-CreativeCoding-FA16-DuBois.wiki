@@ -6,6 +6,8 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 1]]: Drawing Machine
 
+[[Assignment 2]]: Play On Words
+
 **Human resources**:
 
 Creative Coding GA: 
