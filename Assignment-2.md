@@ -24,4 +24,4 @@ Ben Rubin's [Shakespeare Machine](https://vimeo.com/54858820)
 
 Josh Raskin's [I Met The Walrus](https://www.youtube.com/watch?v=jmR0V6s3NKk)
 
-Allison Parrish's Work(http://www.decontextualize.com)
+Allison Parrish's [Work](http://www.decontextualize.com)
