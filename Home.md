@@ -8,6 +8,8 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 2]]: Play On Words
 
+[[THE GREAT MIDTERM ASSIGNMENT]]
+
 **Human resources**:
 
 Creative Coding GA: 
